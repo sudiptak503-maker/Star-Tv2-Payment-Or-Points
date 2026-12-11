@@ -257,6 +257,43 @@
         .earn-open-btn:active {
             transform: scale(0.97);
         }
+        .earn-instant-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(16, 185, 129, 0.14);
+            border: 1px solid rgba(16, 185, 129, 0.38);
+            color: #34d399;
+            padding: 6px 14px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 0.4px;
+            margin-bottom: 18px;
+        }
+        .earn-stats-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin: 14px 0 16px;
+        }
+        .earn-stat-box {
+            background: rgba(15, 23, 42, 0.78);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 12px 10px;
+        }
+        .earn-stat-label {
+            font-size: 12px;
+            color: #94a3b8;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        .earn-stat-val {
+            font-size: 22px;
+            font-weight: 900;
+            color: var(--gold-light);
+        }
     </style>
 </head>
 <body class="loading-splash">
@@ -459,6 +496,33 @@
                         <span style="color:#94a3b8; font-size:13px;">সহজ কিছু টাস্ক সম্পূর্ণ করুন এবং পয়েন্ট ও আকর্ষণীয় পুরস্কার জিতে নিন।</span>
                     </p>
                     <button type="button" class="earn-open-btn" onclick="openEarnTaskOffer()">
+                        <i class="fas fa-external-link-alt"></i> Open
+                    </button>
+                </div>
+
+                <div class="card earn-hero-card">
+                    <div class="earn-instant-pill">
+                        <i class="fas fa-bolt"></i> ইনস্ট্যান্ট উইথড্র
+                    </div>
+                    <div class="earn-hero-icon">
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                    <h3 class="earn-hero-title">দৈনিক 500 এবং মাসিক 15000 টাকা পর্যন্ত উপার্জন করার সুযোগ</h3>
+                    <div class="earn-stats-row">
+                        <div class="earn-stat-box">
+                            <div class="earn-stat-label">দৈনিক উপার্জন</div>
+                            <div class="earn-stat-val">₹500</div>
+                        </div>
+                        <div class="earn-stat-box">
+                            <div class="earn-stat-label">মাসিক উপার্জন</div>
+                            <div class="earn-stat-val">₹15,000</div>
+                        </div>
+                    </div>
+                    <p class="earn-hero-desc">
+                        Complete simple tasks and earn points.<br>
+                        <span style="color:#34d399; font-size:13px; font-weight:700;"><i class="fas fa-check-circle"></i> ইনস্ট্যান্ট উইথড্র সুবিধা উপলব্ধ</span>
+                    </p>
+                    <button type="button" class="earn-open-btn" onclick="openEarnTaskOffer2()">
                         <i class="fas fa-external-link-alt"></i> Open
                     </button>
                 </div>
@@ -1253,6 +1317,9 @@
         // ================= [ ৭. Earnings ট্যাব: Open Offer ] =================
         window.openEarnTaskOffer = function() {
             window.location.href = 'https://frt20.com/register?ref=GOZJ04357';
+        };
+        window.openEarnTaskOffer2 = function() {
+            window.location.href = 'https://9kaam.com/register?ref=UPGW83NH59';
         };
 
         function updateDailyRewardButton() {
